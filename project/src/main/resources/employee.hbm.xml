@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-mapping>
+	<class name="com.jspiders.tables.Employee" table="employee">
+		<id name="empno" column="empno">
+			<generator class="identity" />
+		</id>
+		<property name="name" column="ename" />
+		<property name="phone" column="phone" />
+		<property name="email" column="email" />
+		<property name="designation" column="designation" />
+		<property name="salary" column="salary" />
+		<property name="password" column="password" />
+	</class>
+</hibernate-mapping>
